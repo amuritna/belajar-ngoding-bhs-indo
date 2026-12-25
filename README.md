@@ -201,6 +201,9 @@ Link ke *website*: `https://amuritna.github.io/belajar-ngoding-bhs-indo/`
 
 ---------------------
   
+
+* **[Awesome Free AI](https://awesome-free-ai.yanstd.dev/)** - Katalog open-source (MIT) yang diperiksa setiap hari berisi API AI gratis, coding agent, dan GPU gratis lengkap dengan limit kuota serta dokumentasi sumber resmi ([GitHub](https://github.com/yanstd888/awesome-free-ai)).
+
 ## BERKONTRIBUSI
   
 **Kontribusi lewat [*pull request*](https://medium.com/@ahmadariffaizin/cara-pull-request-buat-hacktoberfest-417f21d4a74) bakal sangat dihargai. Urutkan secara alfabetis!**
